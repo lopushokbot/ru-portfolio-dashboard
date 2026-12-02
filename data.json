@@ -1,13 +1,13 @@
 {
  "meta": {
-  "builtAt": "2026-12-01T04:03:16.458Z",
-  "pricesAsOf": "2026-11-30",
-  "earningsAsOf": "2026-12-01",
+  "builtAt": "2026-12-02T04:03:07.048Z",
+  "pricesAsOf": "2026-12-01",
+  "earningsAsOf": "2026-12-02",
   "forwardSource": "dohod.ru next-12-months net income forecast (Dohod's own analysts — not a multi-broker consensus)",
   "sources": {
    "smartlab": 47,
    "tbank": 50,
-   "forward": 47,
+   "forward": 46,
    "universe": 50
   },
   "warnings": []
@@ -17,49 +17,49 @@
    "key": "imoex",
    "name": "MOEX Russia Index",
    "secid": "IMOEX",
-   "price": 2338.81,
-   "priceDate": "2026-11-30",
+   "price": 2297.2,
+   "priceDate": "2026-12-01",
    "members": 44,
    "trailing": {
-    "pe": 3.6405792309956406,
-    "exLoss": 3.4594242777257853,
+    "pe": 3.530008393096205,
+    "exLoss": 3.355943484964601,
     "n": 44,
     "losers": 5,
     "coverage": 1.0000000000000002,
-    "level": 2338.81,
-    "date": "2026-11-30"
+    "level": 2297.2,
+    "date": "2026-12-01"
    },
    "forward": {
-    "pe": 3.533096669065196,
-    "exLoss": 3.533096669065196,
+    "pe": 3.4304288471676214,
+    "exLoss": 3.4304288471676214,
     "n": 42,
     "losers": 0,
-    "coverage": 0.9935,
-    "level": 2338.81,
-    "date": "2026-11-30"
+    "coverage": 0.9935000000000002,
+    "level": 2297.2,
+    "date": "2026-12-01"
    },
    "divYield": {
-    "pct": 8.856797965755128,
+    "pct": 9.042142606522283,
     "n": 44,
     "coverage": 1.0000000000000002,
-    "date": "2026-11-30"
+    "date": "2026-12-01"
    }
   }
  ],
  "macro": {
   "keyRate": {
    "rate": 14,
-   "date": "2026-11-30"
+   "date": "2026-12-01"
   },
   "ofz": {
-   "date": "2026-11-30",
-   "y1": 14.4134,
-   "y5": 16.3896,
-   "y10": 16.9587
+   "date": "2026-12-01",
+   "y1": 14.5761,
+   "y5": 16.5178,
+   "y10": 16.9923
   },
   "usdrub": {
-   "rate": 82.3692,
-   "date": "2026-12-01"
+   "rate": 83.0415,
+   "date": "2026-12-02"
   }
  },
  "groups": {
@@ -134,16 +134,16 @@
    "name": "Sberbank",
    "group": "banks",
    "metric": "pb",
-   "price": 287.95,
-   "priceDate": "2026-11-30",
+   "price": 282.9,
+   "priceDate": "2026-12-01",
    "ttmEps": 89.4,
    "ttmSrc": "smart-lab",
    "ttmCheck": 87.91,
    "bvps": 398.68065701509715,
-   "fwdEps": 93.50134172953369,
+   "fwdEps": 94.57231528290157,
    "fwd": {
-    "eps": 93.50134172953369,
-    "netIncome": 2018.54127,
+    "eps": 94.57231528290157,
+    "netIncome": 2041.66184,
     "source": "dohod.ru",
     "basis": "ntm"
    },
@@ -186,8 +186,8 @@
    "name": "T-Technologies",
    "group": "banks",
    "metric": "pb",
-   "price": 281.82,
-   "priceDate": "2026-11-30",
+   "price": 278.4,
+   "priceDate": "2026-12-01",
    "ttmEps": 76.9,
    "ttmSrc": "smart-lab",
    "ttmCheck": 81.03,
@@ -254,16 +254,16 @@
    "t": "LKOH",
    "name": "LUKOIL",
    "group": "oil",
-   "price": 5838,
-   "priceDate": "2026-11-30",
+   "price": 5807.5,
+   "priceDate": "2026-12-01",
    "ttmEps": 629.1,
    "ttmSrc": "smart-lab",
    "ttmCheck": -1451.7,
    "bvps": null,
-   "fwdEps": 1243.779711782519,
+   "fwdEps": 1507.2439486373023,
    "fwd": {
-    "eps": 1243.779711782519,
-    "netIncome": 861.80826,
+    "eps": 1507.2439486373023,
+    "netIncome": 1044.36121,
     "source": "dohod.ru",
     "basis": "ntm"
    },
@@ -314,16 +314,16 @@
    "t": "NVTK",
    "name": "NOVATEK",
    "group": "oil",
-   "price": 1002.3,
-   "priceDate": "2026-11-30",
+   "price": 981.2,
+   "priceDate": "2026-12-01",
    "ttmEps": 58,
    "ttmSrc": "smart-lab",
    "ttmCheck": 59.2,
    "bvps": null,
-   "fwdEps": 185.84566295454545,
+   "fwdEps": 211.5860794318182,
    "fwd": {
-    "eps": 185.84566295454545,
-    "netIncome": 563.9454599999999,
+    "eps": 211.5860794318182,
+    "netIncome": 642.0543100000001,
     "source": "dohod.ru",
     "basis": "ntm"
    },
@@ -369,16 +369,16 @@
    "t": "TATN",
    "name": "Tatneft",
    "group": "oil",
-   "price": 553.9,
-   "priceDate": "2026-11-30",
+   "price": 543.2,
+   "priceDate": "2026-12-01",
    "ttmEps": 122,
    "ttmSrc": "smart-lab",
    "ttmCheck": 116.34,
    "bvps": null,
-   "fwdEps": 148.8898648607976,
+   "fwdEps": 103.17674943566591,
    "fwd": {
-    "eps": 148.8898648607976,
-    "netIncome": 324.38464,
+    "eps": 103.17674943566591,
+    "netIncome": 224.79,
     "source": "dohod.ru",
     "basis": "ntm"
    },
@@ -433,16 +433,16 @@
    "t": "GMKN",
    "name": "Norilsk Nickel",
    "group": "metals",
-   "price": 108.38,
-   "priceDate": "2026-11-30",
+   "price": 105.22,
+   "priceDate": "2026-12-01",
    "ttmEps": 14.7,
    "ttmSrc": "smart-lab",
    "ttmCheck": 14.67,
    "bvps": null,
-   "fwdEps": 11.826692234611954,
+   "fwdEps": 11.201870767172165,
    "fwd": {
-    "eps": 11.826692234611954,
-    "netIncome": 180.37717,
+    "eps": 11.201870767172165,
+    "netIncome": 170.84758,
     "source": "dohod.ru",
     "basis": "ntm"
    },
@@ -484,8 +484,8 @@
    "t": "X5",
    "name": "X5 Group",
    "group": "retail",
-   "price": 2343.5,
-   "priceDate": "2026-11-30",
+   "price": 2331,
+   "priceDate": "2026-12-01",
    "ttmEps": 302.7,
    "ttmSrc": "smart-lab",
    "ttmCheck": 310.2,
@@ -544,8 +544,8 @@
    "t": "YDEX",
    "name": "Yandex",
    "group": "internet",
-   "price": 3282,
-   "priceDate": "2026-11-30",
+   "price": 3186.5,
+   "priceDate": "2026-12-01",
    "ttmEps": 460,
    "ttmSrc": "smart-lab",
    "ttmCheck": 443.42,
@@ -599,8 +599,8 @@
    "t": "HEAD",
    "name": "HeadHunter",
    "group": "internet",
-   "price": 2616,
-   "priceDate": "2026-11-30",
+   "price": 2555,
+   "priceDate": "2026-12-01",
    "ttmEps": 410.7,
    "ttmSrc": "smart-lab",
    "ttmCheck": 371.06,
@@ -654,8 +654,8 @@
    "t": "CNRU",
    "name": "CIAN",
    "group": "internet",
-   "price": 757.8,
-   "priceDate": "2026-11-30",
+   "price": 722.2,
+   "priceDate": "2026-12-01",
    "ttmEps": 46,
    "ttmSrc": "smart-lab",
    "ttmCheck": null,
@@ -715,16 +715,16 @@
    "t": "VTBR",
    "name": "VTB",
    "metric": "pb",
-   "price": 56.295,
-   "priceDate": "2026-11-30",
+   "price": 55.045,
+   "priceDate": "2026-12-01",
    "ttmEps": 39.1,
    "ttmSrc": "smart-lab",
    "ttmCheck": null,
    "bvps": 229.03774752475246,
-   "fwdEps": 37.231088080728135,
+   "fwdEps": 37.35126603878116,
    "fwd": {
-    "eps": 37.231088080728135,
-    "netIncome": 481.24276000000003,
+    "eps": 37.35126603878116,
+    "netIncome": 482.79616,
     "source": "dohod.ru",
     "basis": "ntm"
    },
@@ -755,8 +755,8 @@
    "t": "BSPB",
    "name": "Bank St. Petersburg",
    "metric": "pb",
-   "price": 237.15,
-   "priceDate": "2026-11-30",
+   "price": 233,
+   "priceDate": "2026-12-01",
    "ttmEps": 64.1,
    "ttmSrc": "smart-lab",
    "ttmCheck": null,
@@ -793,11 +793,11 @@
    "t": "CBOM",
    "name": "Credit Bank of Moscow",
    "metric": "pb",
-   "price": 10.12,
-   "priceDate": "2026-11-30",
+   "price": 10.003,
+   "priceDate": "2026-12-01",
    "ttmEps": 0.48,
    "ttmSrc": "smart-lab",
-   "ttmCheck": 0.94,
+   "ttmCheck": 0.48,
    "bvps": 12.243493867783428,
    "fwdEps": 0.9669213,
    "fwd": {
@@ -827,8 +827,8 @@
    "t": "SVCB",
    "name": "Sovcombank",
    "metric": "pb",
-   "price": 10.78,
-   "priceDate": "2026-11-30",
+   "price": 10.635,
+   "priceDate": "2026-12-01",
    "ttmEps": 3.8,
    "ttmSrc": "smart-lab",
    "ttmCheck": 3.8,
@@ -867,8 +867,8 @@
    "t": "DOMRF",
    "name": "DOM.RF",
    "metric": "pb",
-   "price": 2204.6,
-   "priceDate": "2026-11-30",
+   "price": 2185,
+   "priceDate": "2026-12-01",
    "ttmEps": 626.4,
    "ttmSrc": "smart-lab",
    "ttmCheck": 626.74,
@@ -907,8 +907,8 @@
    "t": "MBNK",
    "name": "MTS Bank",
    "metric": "pb",
-   "price": 920,
-   "priceDate": "2026-11-30",
+   "price": 904,
+   "priceDate": "2026-12-01",
    "ttmEps": 455.8,
    "ttmSrc": "smart-lab",
    "ttmCheck": 398.7,
@@ -946,16 +946,16 @@
   {
    "t": "ROSN",
    "name": "Rosneft",
-   "price": 328.1,
-   "priceDate": "2026-11-30",
-   "ttmEps": 23.4,
+   "price": 321.8,
+   "priceDate": "2026-12-01",
+   "ttmEps": 46.1,
    "ttmSrc": "smart-lab",
    "ttmCheck": 38.59,
    "bvps": null,
-   "fwdEps": 58.805294516129024,
+   "fwdEps": 108.98688322494888,
    "fwd": {
-    "eps": 58.805294516129024,
-    "netIncome": 623.2356,
+    "eps": 108.98688322494888,
+    "netIncome": 1156.06477,
     "source": "dohod.ru",
     "basis": "ntm"
    },
@@ -976,7 +976,7 @@
     }
    ],
    "earnings": {
-    "lastReported": "2026-08-31",
+    "lastReported": "2026-11-30",
     "lastPeriod": "Q1 2026",
     "next": "2027-03-26",
     "nextPeriod": "Q4 2026",
@@ -994,16 +994,16 @@
   {
    "t": "SIBN",
    "name": "Gazprom Neft",
-   "price": 507,
-   "priceDate": "2026-11-30",
+   "price": 498.8,
+   "priceDate": "2026-12-01",
    "ttmEps": 110,
    "ttmSrc": "smart-lab",
-   "ttmCheck": 79.47,
+   "ttmCheck": 109.35,
    "bvps": null,
-   "fwdEps": 100.3321092791411,
+   "fwdEps": 126.68622392638036,
    "fwd": {
-    "eps": 100.3321092791411,
-    "netIncome": 475.75662,
+    "eps": 126.68622392638036,
+    "netIncome": 600.7230400000001,
     "source": "dohod.ru",
     "basis": "ntm"
    },
@@ -1037,16 +1037,16 @@
   {
    "t": "SNGS",
    "name": "Surgutneftegas",
-   "price": 15.755,
-   "priceDate": "2026-11-30",
+   "price": 15.26,
+   "priceDate": "2026-12-01",
    "ttmEps": 37,
    "ttmSrc": "smart-lab",
    "ttmCheck": 37.01,
    "bvps": null,
-   "fwdEps": 18.845306278366113,
+   "fwdEps": 15.227478184568838,
    "fwd": {
-    "eps": 18.845306278366113,
-    "netIncome": 673.3376999999999,
+    "eps": 15.227478184568838,
+    "netIncome": 544.0736800000001,
     "source": "dohod.ru",
     "basis": "ntm"
    },
@@ -1076,16 +1076,16 @@
   {
    "t": "GAZP",
    "name": "Gazprom",
-   "price": 102.11,
-   "priceDate": "2026-11-30",
+   "price": 97.29,
+   "priceDate": "2026-12-01",
    "ttmEps": 70.7,
    "ttmSrc": "smart-lab",
-   "ttmCheck": 47.32,
+   "ttmCheck": 54.04,
    "bvps": null,
-   "fwdEps": 54.18299246861925,
+   "fwdEps": 55.751308213389116,
    "fwd": {
-    "eps": 54.18299246861925,
-    "netIncome": 1282.152,
+    "eps": 55.751308213389116,
+    "netIncome": 1319.26363,
     "source": "dohod.ru",
     "basis": "ntm"
    },
@@ -1109,16 +1109,16 @@
   {
    "t": "NLMK",
    "name": "NLMK",
-   "price": 68.32,
-   "priceDate": "2026-11-30",
+   "price": 65.46,
+   "priceDate": "2026-12-01",
    "ttmEps": 6.46,
    "ttmSrc": "smart-lab",
    "ttmCheck": 6.46,
    "bvps": null,
-   "fwdEps": 9.560177369509043,
+   "fwdEps": 5.348374217054264,
    "fwd": {
-    "eps": 9.560177369509043,
-    "netIncome": 57.27227,
+    "eps": 5.348374217054264,
+    "netIncome": 32.04057,
     "source": "dohod.ru",
     "basis": "ntm"
    },
@@ -1142,16 +1142,16 @@
   {
    "t": "MAGN",
    "name": "MMK",
-   "price": 20.85,
-   "priceDate": "2026-11-30",
+   "price": 20.02,
+   "priceDate": "2026-12-01",
    "ttmEps": -3.46,
    "ttmSrc": "smart-lab",
    "ttmCheck": -3.46,
    "bvps": null,
-   "fwdEps": 0.6903859112805869,
+   "fwdEps": 2.0922471414393526,
    "fwd": {
-    "eps": 0.6903859112805869,
-    "netIncome": 7.714600000000001,
+    "eps": 2.0922471414393526,
+    "netIncome": 23.379459999999998,
     "source": "dohod.ru",
     "basis": "ntm"
    },
@@ -1175,16 +1175,16 @@
   {
    "t": "CHMF",
    "name": "Severstal",
-   "price": 622.4,
-   "priceDate": "2026-11-30",
+   "price": 596.2,
+   "priceDate": "2026-12-01",
    "ttmEps": 1.84,
    "ttmSrc": "smart-lab",
    "ttmCheck": 1.83,
    "bvps": null,
-   "fwdEps": 140.78542545454548,
+   "fwdEps": 145.6013625974026,
    "fwd": {
-    "eps": 140.78542545454548,
-    "netIncome": 117.83127999999999,
+    "eps": 145.6013625974026,
+    "netIncome": 121.86201,
     "source": "dohod.ru",
     "basis": "ntm"
    },
@@ -1208,16 +1208,16 @@
   {
    "t": "RUAL",
    "name": "Rusal",
-   "price": 22.055,
-   "priceDate": "2026-11-30",
+   "price": 21.585,
+   "priceDate": "2026-12-01",
    "ttmEps": -2.24,
    "ttmSrc": "smart-lab",
    "ttmCheck": 0.17,
    "bvps": null,
-   "fwdEps": 2.8141270228874986,
+   "fwdEps": 2.688909570914519,
    "fwd": {
-    "eps": 2.8141270228874986,
-    "netIncome": 42.75506,
+    "eps": 2.688909570914519,
+    "netIncome": 40.85263,
     "source": "dohod.ru",
     "basis": "ntm"
    },
@@ -1241,16 +1241,16 @@
   {
    "t": "PLZL",
    "name": "Polyus",
-   "price": 1005.6,
-   "priceDate": "2026-11-30",
+   "price": 983.8,
+   "priceDate": "2026-12-01",
    "ttmEps": 149.1,
    "ttmSrc": "smart-lab",
    "ttmCheck": 213,
    "bvps": null,
-   "fwdEps": 111.76480886643667,
+   "fwdEps": 84.46321735830459,
    "fwd": {
-    "eps": 111.76480886643667,
-    "netIncome": 152.09309,
+    "eps": 84.46321735830459,
+    "netIncome": 114.94022,
     "source": "dohod.ru",
     "basis": "ntm"
    },
@@ -1288,8 +1288,8 @@
   {
    "t": "ALRS",
    "name": "ALROSA",
-   "price": 21.62,
-   "priceDate": "2026-11-30",
+   "price": 20.81,
+   "priceDate": "2026-12-01",
    "ttmEps": -1.89,
    "ttmSrc": "smart-lab",
    "ttmCheck": -2.07,
@@ -1299,7 +1299,8 @@
     "eps": 1.3689057796569437,
     "netIncome": 10.08195,
     "source": "dohod.ru",
-    "basis": "ntm"
+    "basis": "ntm",
+    "stale": true
    },
    "divTtm": 0,
    "earnings": {
@@ -1321,8 +1322,8 @@
   {
    "t": "MGNT",
    "name": "Magnit",
-   "price": 1757.5,
-   "priceDate": "2026-11-30",
+   "price": 1680.5,
+   "priceDate": "2026-12-01",
    "ttmEps": -400.6,
    "ttmSrc": "smart-lab",
    "ttmCheck": -368.92,
@@ -1348,8 +1349,8 @@
   {
    "t": "LENT",
    "name": "Lenta",
-   "price": 1916,
-   "priceDate": "2026-11-30",
+   "price": 1865,
+   "priceDate": "2026-12-01",
    "ttmEps": 284.2,
    "ttmSrc": "smart-lab",
    "ttmCheck": 269.05,
@@ -1381,8 +1382,8 @@
   {
    "t": "FIXR",
    "name": "Fix Price",
-   "price": 0.6124,
-   "priceDate": "2026-11-30",
+   "price": 0.6067,
+   "priceDate": "2026-12-01",
    "ttmEps": 0.1,
    "ttmSrc": "smart-lab",
    "ttmCheck": 0.1,
@@ -1419,8 +1420,8 @@
   {
    "t": "OZON",
    "name": "Ozon",
-   "price": 3482.5,
-   "priceDate": "2026-11-30",
+   "price": 3374.5,
+   "priceDate": "2026-12-01",
    "ttmEps": 101.5,
    "ttmSrc": "smart-lab",
    "ttmCheck": 103.13,
@@ -1467,8 +1468,8 @@
   {
    "t": "VKCO",
    "name": "VK",
-   "price": 219.1,
-   "priceDate": "2026-11-30",
+   "price": 218.25,
+   "priceDate": "2026-12-01",
    "ttmEps": -21.8,
    "ttmSrc": "smart-lab",
    "ttmCheck": -28.17,
@@ -1494,8 +1495,8 @@
   {
    "t": "POSI",
    "name": "Positive Technologies",
-   "price": 1308.8,
-   "priceDate": "2026-11-30",
+   "price": 1305,
+   "priceDate": "2026-12-01",
    "ttmEps": 169.6,
    "ttmSrc": "smart-lab",
    "ttmCheck": 173.19,
@@ -1533,16 +1534,16 @@
   {
    "t": "ASTR",
    "name": "Astra Group",
-   "price": 201.3,
-   "priceDate": "2026-11-30",
+   "price": 199.1,
+   "priceDate": "2026-12-01",
    "ttmEps": 33.2,
    "ttmSrc": "smart-lab",
    "ttmCheck": 32.21,
    "bvps": null,
-   "fwdEps": 33.48403385939742,
+   "fwdEps": 33.08453830703014,
    "fwd": {
-    "eps": 33.48403385939742,
-    "netIncome": 7.02963,
+    "eps": 33.08453830703014,
+    "netIncome": 6.94576,
     "source": "dohod.ru",
     "basis": "ntm"
    },
@@ -1574,7 +1575,7 @@
   {
    "t": "AFKS",
    "name": "Система ао",
-   "price": 7.672,
+   "price": 7.546,
    "ttmEps": -16.9,
    "fwdEps": null,
    "divTtm": 0,
@@ -1583,43 +1584,43 @@
   {
    "t": "AFLT",
    "name": "Аэрофлот",
-   "price": 34.36,
+   "price": 33.12,
    "ttmEps": 6.08,
-   "fwdEps": 10.208830016528927,
+   "fwdEps": 5.650023404958678,
    "divTtm": 5.29,
    "ttmSrc": "smart-lab"
   },
   {
    "t": "ENPG",
    "name": "ЭН+ГРУП ао",
-   "price": 296,
+   "price": 287,
    "ttmEps": 91.9,
-   "fwdEps": 118.36615105621804,
+   "fwdEps": 112.26511827938671,
    "divTtm": 0,
    "ttmSrc": "smart-lab"
   },
   {
    "t": "FLOT",
    "name": "Совкомфлот",
-   "price": 77.58,
+   "price": 75.9,
    "ttmEps": 5.09,
-   "fwdEps": 17.141525694214877,
+   "fwdEps": 17.596411842975208,
    "divTtm": 4.87,
    "ttmSrc": "smart-lab"
   },
   {
    "t": "IRAO",
    "name": "ИнтерРАОао",
-   "price": 2.4255,
+   "price": 2.32,
    "ttmEps": 0.77,
-   "fwdEps": 1.1620330806451613,
+   "fwdEps": 1.0264137258064516,
    "divTtm": 0.321425305,
    "ttmSrc": "smart-lab"
   },
   {
    "t": "MDMG",
    "name": "MDMG-ао",
-   "price": 1259.7,
+   "price": 1238.7,
    "ttmEps": 146.5,
    "fwdEps": 156.90229909090908,
    "divTtm": 85,
@@ -1628,16 +1629,16 @@
   {
    "t": "MOEX",
    "name": "МосБиржа",
-   "price": 161.08,
+   "price": 160.54,
    "ttmEps": 29.1,
-   "fwdEps": 29.12829361445783,
+   "fwdEps": 31.053710015060243,
    "divTtm": 19.57,
    "ttmSrc": "smart-lab"
   },
   {
    "t": "MTSS",
    "name": "МТС-ао",
-   "price": 172.3,
+   "price": 168.7,
    "ttmEps": 29.8,
    "fwdEps": 46.21636,
    "divTtm": 35,
@@ -1646,25 +1647,25 @@
   {
    "t": "PHOR",
    "name": "ФосАгро ао",
-   "price": 5119,
+   "price": 5024,
    "ttmEps": 346.9,
-   "fwdEps": 529.0531724498886,
+   "fwdEps": 549.7959381959911,
    "divTtm": 0,
    "ttmSrc": "smart-lab"
   },
   {
    "t": "RAGR",
    "name": "Русагро",
-   "price": 68.78,
+   "price": 66.3,
    "ttmEps": 12,
-   "fwdEps": 23.605147826086956,
+   "fwdEps": 23.875846956521737,
    "divTtm": 16.48,
    "ttmSrc": "smart-lab"
   },
   {
    "t": "RENI",
    "name": "Ренессанс",
-   "price": 65,
+   "price": 65.12,
    "ttmEps": 10.1,
    "fwdEps": 8.910528014184397,
    "divTtm": 4.1,
@@ -1673,54 +1674,54 @@
   {
    "t": "RTKM",
    "name": "Ростел -ао",
-   "price": 42.29,
+   "price": 40.77,
    "ttmEps": 3.19,
-   "fwdEps": 5.561664742857142,
+   "fwdEps": 4.952432466666667,
    "divTtm": 2.71,
    "ttmSrc": "smart-lab"
   },
   {
    "t": "SBERP",
    "name": "Сбербанк-п",
-   "price": 288.13,
+   "price": 283.23,
    "ttmEps": 89.4,
-   "fwdEps": 93.50134172953369,
+   "fwdEps": 94.57231528290157,
    "divTtm": 37.64,
    "ttmSrc": "smart-lab"
   },
   {
    "t": "SNGSP",
    "name": "Сургнфгз-п",
-   "price": 42.095,
+   "price": 41.8,
    "ttmEps": 37,
-   "fwdEps": 18.845306278366113,
+   "fwdEps": 15.227478184568838,
    "divTtm": 0.85,
    "ttmSrc": "smart-lab"
   },
   {
    "t": "TATNP",
    "name": "Татнфт 3ап",
-   "price": 548.9,
+   "price": 537.9,
    "ttmEps": 122,
-   "fwdEps": 148.8898648607976,
+   "fwdEps": 103.17674943566591,
    "divTtm": 52.620000000000005,
    "ttmSrc": "smart-lab"
   },
   {
    "t": "TRNFP",
    "name": "Транснф ап",
-   "price": 1009.8,
-   "ttmEps": 326.8,
-   "fwdEps": 446.00023853842026,
+   "price": 1000,
+   "ttmEps": 431.2,
+   "fwdEps": 448.0643443648209,
    "divTtm": 204.17,
    "ttmSrc": "smart-lab"
   },
   {
    "t": "UGLD",
    "name": "ЮГК",
-   "price": 0.6369,
+   "price": 0.6215,
    "ttmEps": 0.1,
-   "fwdEps": 0.13750214592274676,
+   "fwdEps": 0.11697278969957081,
    "divTtm": 0,
    "ttmSrc": "smart-lab"
   }
@@ -1748,15 +1749,15 @@
   },
   {
    "t": "CHMF",
-   "w": 0.0082
+   "w": 0.008
   },
   {
    "t": "CNRU",
-   "w": 0.004
+   "w": 0.0039
   },
   {
    "t": "DOMRF",
-   "w": 0.0068
+   "w": 0.0069
   },
   {
    "t": "ENPG",
@@ -1764,15 +1765,15 @@
   },
   {
    "t": "FLOT",
-   "w": 0.0035
+   "w": 0.0036
   },
   {
    "t": "GAZP",
-   "w": 0.0973
+   "w": 0.095
   },
   {
    "t": "GMKN",
-   "w": 0.0376
+   "w": 0.0369
   },
   {
    "t": "HEAD",
@@ -1780,23 +1781,23 @@
   },
   {
    "t": "IRAO",
-   "w": 0.0098
+   "w": 0.0095
   },
   {
    "t": "LKOH",
-   "w": 0.1734
+   "w": 0.1762
   },
   {
    "t": "MAGN",
-   "w": 0.0048
+   "w": 0.0047
   },
   {
    "t": "MDMG",
-   "w": 0.0039
+   "w": 0.004
   },
   {
    "t": "MOEX",
-   "w": 0.0116
+   "w": 0.0117
   },
   {
    "t": "MTSS",
@@ -1804,15 +1805,15 @@
   },
   {
    "t": "NLMK",
-   "w": 0.0073
+   "w": 0.0072
   },
   {
    "t": "NVTK",
-   "w": 0.0439
+   "w": 0.0438
   },
   {
    "t": "OZON",
-   "w": 0.0336
+   "w": 0.0334
   },
   {
    "t": "PHOR",
@@ -1820,15 +1821,15 @@
   },
   {
    "t": "PLZL",
-   "w": 0.0207
+   "w": 0.0208
   },
   {
    "t": "POSI",
-   "w": 0.0043
+   "w": 0.0044
   },
   {
    "t": "RAGR",
-   "w": 0.0023
+   "w": 0.0022
   },
   {
    "t": "RENI",
@@ -1836,7 +1837,7 @@
   },
   {
    "t": "ROSN",
-   "w": 0.0262
+   "w": 0.0263
   },
   {
    "t": "RTKM",
@@ -1848,7 +1849,7 @@
   },
   {
    "t": "SBER",
-   "w": 0.1224
+   "w": 0.1227
   },
   {
    "t": "SBERP",
@@ -1860,7 +1861,7 @@
   },
   {
    "t": "SNGSP",
-   "w": 0.0204
+   "w": 0.0205
   },
   {
    "t": "SVCB",
@@ -1868,15 +1869,15 @@
   },
   {
    "t": "T",
-   "w": 0.0528
+   "w": 0.0533
   },
   {
    "t": "TATN",
-   "w": 0.0508
+   "w": 0.051
   },
   {
    "t": "TATNP",
-   "w": 0.0109
+   "w": 0.011
   },
   {
    "t": "TRNFP",
@@ -1896,11 +1897,11 @@
   },
   {
    "t": "X5",
-   "w": 0.0318
+   "w": 0.0323
   },
   {
    "t": "YDEX",
-   "w": 0.0581
+   "w": 0.0571
   }
  ],
  "notes": []
