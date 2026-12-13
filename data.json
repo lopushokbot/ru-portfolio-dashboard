@@ -1,11 +1,11 @@
 {
  "meta": {
-  "builtAt": "2026-12-12T04:04:46.074Z",
+  "builtAt": "2026-12-13T04:02:57.294Z",
   "pricesAsOf": "2026-12-11",
-  "earningsAsOf": "2026-12-12",
+  "earningsAsOf": "2026-12-13",
   "forwardSource": "dohod.ru next-12-months net income forecast (Dohod's own analysts — not a multi-broker consensus)",
   "sources": {
-   "smartlab": 46,
+   "smartlab": 47,
    "tbank": 50,
    "forward": 46,
    "universe": 50
@@ -21,7 +21,7 @@
    "priceDate": "2026-12-11",
    "members": 44,
    "trailing": {
-    "pe": 3.3948846892223785,
+    "pe": 3.3945044008327327,
     "exLoss": 3.2299978562289566,
     "n": 44,
     "losers": 5,
@@ -39,7 +39,7 @@
     "date": "2026-12-11"
    },
    "divYield": {
-    "pct": 11.318065582242554,
+    "pct": 11.360166615804967,
     "n": 44,
     "coverage": 0.9996,
     "date": "2026-12-11"
@@ -1284,8 +1284,8 @@
    "name": "ALROSA",
    "price": 20.19,
    "priceDate": "2026-12-11",
-   "ttmEps": -2.07,
-   "ttmSrc": "T-Bank",
+   "ttmEps": -1.89,
+   "ttmSrc": "smart-lab",
    "ttmCheck": -2.07,
    "bvps": null,
    "fwdEps": 1.3689057796569437,
@@ -1644,7 +1644,7 @@
    "price": 4846,
    "ttmEps": 346.9,
    "fwdEps": 549.7959381959911,
-   "divTtm": 0,
+   "divTtm": 309,
    "ttmSrc": "smart-lab"
   },
   {
