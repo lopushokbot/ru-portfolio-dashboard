@@ -126,8 +126,9 @@ export async function cbrUsdRub() {
 const TB_CA = fs.readFileSync(path.join(ROOT, "certs/russian_trusted_root_ca.pem"));
 const TB_HOST = "invest-public-api.tbank.ru";
 export function tbankToken() {
-  if (process.env.TBANK_TOKEN) return process.env.TBANK_TOKEN;
-  try { return fs.readFileSync(path.join(ROOT, ".env"), "utf8").match(/TBANK_TOKEN=(\S+)/)?.[1] || null; } catch { return null; }
+  if (process.env.TBANK_TOKEN_RUSSIA) return process.env.TBANK_TOKEN_RUSSIA;
+  // account «Россия» token, from the one secrets file (hub step 5, 2026-12-17)
+  try { return fs.readFileSync(path.join(process.env.HOME, "hub/secrets/.env"), "utf8").match(/^TBANK_TOKEN_RUSSIA=(\S+)/m)?.[1] || null; } catch { return null; }
 }
 function tbPost(method, body, token) {
   return new Promise((resolve, reject) => {

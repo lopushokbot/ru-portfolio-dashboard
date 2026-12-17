@@ -1,6 +1,6 @@
 # Russian Portfolio Valuation Dashboard (v3)
 
-Apple-style static dashboard of trailing and forward P/E for Sema's 10 Russian holdings versus hand-picked peer groups and a bottom-up MOEX Russia Index, plus dividend yields, analyst target prices, report/dividend calendar and the equity–OFZ yield gap. Same format and design system as the US Portfolio Valuation Dashboard (`~/Documents/ppppp/workspace/us-portfolio-dashboard`). Static `index.html` + `data.json`, no build step.
+Apple-style static dashboard of trailing and forward P/E for Sema's 10 Russian holdings versus hand-picked peer groups and a bottom-up MOEX Russia Index, plus dividend yields, analyst target prices, report/dividend calendar and the equity–OFZ yield gap. Same format and design system as the US Portfolio Valuation Dashboard (`~/hub/projects/us-portfolio-dashboard`). Static `index.html` + `data.json`, no build step.
 
 ## Live / paths
 
@@ -8,7 +8,7 @@ Apple-style static dashboard of trailing and forward P/E for Sema's 10 Russian h
 |---|---|
 | Live | https://lopushokbot.github.io/ru-portfolio-dashboard/ (GitHub Pages, branch `main`, root) |
 | GitHub | https://github.com/lopushokbot/ru-portfolio-dashboard (public — data.json holds only public market data) |
-| Local (canonical) | `/Users/iibot/ru-portfolio-dashboard/` — outside `~/Documents` because macOS TCC blocks launchd there. Symlink at `~/Documents/ppppp/workspace/ru-portfolio-dashboard`. |
+| Local (canonical) | `/Users/iibot/ru-portfolio-dashboard/` — outside `~/Documents` because macOS TCC blocks launchd there. Symlink at `~/hub/projects/ru-portfolio-dashboard`. |
 | Schedule | LaunchAgent `com.lopushokbot.ru-dashboard` (plist copy in repo) → `run.sh`: daily 08:00 Dubai + hourly catch-up until 22:59, one success/day |
 | v2 backup | `~/ru-portfolio-dashboard-v2-backup/` (old Python 5-source generator, incl. its uncommitted local edits) |
 

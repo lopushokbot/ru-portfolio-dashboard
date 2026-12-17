@@ -50,7 +50,7 @@ NODE=/opt/homebrew/bin/node
     echo "No data changes."
   else
     git commit -q -m "Data update $(TZ=Asia/Dubai date '+%Y-%m-%d %H:%M') Dubai"
-    git pull -q --rebase && git push -q || { echo "=== Failed $(date): push ==="; exit 1; }
+    git pull -q --rebase --autostash && git push -q || { echo "=== Failed $(date): push ==="; exit 1; }
   fi
   echo "=== Done $(date) ==="
 } >> "$LOG" 2>&1
