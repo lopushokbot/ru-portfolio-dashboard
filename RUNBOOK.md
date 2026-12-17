@@ -25,7 +25,7 @@
 
 | Symptom | Cause | Fix |
 |---------|-------|-----|
-| Header: "T-Bank token expired" | Token revoked/expired (HTTP 401) | New **read-only** token in the T-Investments app → Settings → API tokens. `echo "TBANK_TOKEN=..." > `~/hub/secrets/.env` (TBANK_TOKEN_RUSSIA) && chmod 600 .env` |
+| Header: "T-Bank token expired" | Token revoked/expired (HTTP 401) | New **read-only** token in the T-Investments app → Settings → API tokens. Put it on the `TBANK_TOKEN_RUSSIA=` line of `~/hub/secrets/.env` (edit that one line in a text editor — never overwrite the file: it holds every key on this Mac) |
 | Header: "T-Bank API unavailable", TLS/certificate errors | T-Bank changed its certificate chain | Check: `echo \| openssl s_client -connect invest-public-api.tbank.ru:443 -showcerts 2>/dev/null \| grep -E "s:\|i:"`. If the root is still "Russian Trusted Root CA", re-download https://gu-st.ru/content/lending/russian_trusted_root_ca_pem.crt into `certs/russian_trusted_root_ca.pem` (SHA-256 must start `D2:6D:2D:02` and end `CA:8E:CF:31`). |
 | Run log ends with "Network not ready (20/20)" | No network for 10 min | Nothing — next hourly tick retries |
 | `Failed: push` | GitHub auth / conflict | `cd ~/ru-portfolio-dashboard && git status && git pull --rebase && git push` |
