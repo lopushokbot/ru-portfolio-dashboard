@@ -25,7 +25,7 @@
 
 | Symptom | Cause | Fix |
 |---------|-------|-----|
-| Header: "T-Bank token expired" | Token revoked/expired (HTTP 401) | New **read-only** token in the T-Investments app → Settings → API tokens. `echo "TBANK_TOKEN=..." > ~/ru-portfolio-dashboard/.env && chmod 600 .env` |
+| Header: "T-Bank token expired" | Token revoked/expired (HTTP 401) | New **read-only** token in the T-Investments app → Settings → API tokens. `echo "TBANK_TOKEN=..." > `~/hub/secrets/.env` (TBANK_TOKEN_RUSSIA) && chmod 600 .env` |
 | Header: "T-Bank API unavailable", TLS/certificate errors | T-Bank changed its certificate chain | Check: `echo \| openssl s_client -connect invest-public-api.tbank.ru:443 -showcerts 2>/dev/null \| grep -E "s:\|i:"`. If the root is still "Russian Trusted Root CA", re-download https://gu-st.ru/content/lending/russian_trusted_root_ca_pem.crt into `certs/russian_trusted_root_ca.pem` (SHA-256 must start `D2:6D:2D:02` and end `CA:8E:CF:31`). |
 | Run log ends with "Network not ready (20/20)" | No network for 10 min | Nothing — next hourly tick retries |
 | `Failed: push` | GitHub auth / conflict | `cd ~/ru-portfolio-dashboard && git status && git pull --rebase && git push` |
@@ -51,3 +51,6 @@
 - **2026-11-26** — Fixed runs failing since 24 Nov: iss.moex.com now uses the Russian state CA. Pinned root extended from T-Bank to MOEX only (`RU_CA_HOSTS` in lib.mjs) and run.sh network check uses `--cacert`.
 - **2026-10-20 (v3.1)** — Sema: SBER + T on P/B instead of P/E (bank P/B chart, P/B history bands, bank-median benchmark); everything grouped by sector (table headers with sector medians, sector-labelled charts and history).
 - **2026-10-20 (v3)** — Rebuilt from scratch in the US-dashboard format at Sema's request (see CLAUDE.md). Fixed T-Bank (state-CA certificate), fixed "not updating" (daily run with catch-up + network wait + git identity), Pages moved from the force-pushed `gh-pages` branch to `main`. v2 Python code is in git history and at `~/ru-portfolio-dashboard-v2-backup/`.
+
+## Changelog
+- 2026-12-17 — Secrets moved to the one file `~/hub/secrets/.env` (hub step 5); old project .env deleted. Backups of changed files: ~/hub/archive/step5-backup-2026-12-17/. run.sh: final pull now uses --autostash (local edits no longer block the push).
