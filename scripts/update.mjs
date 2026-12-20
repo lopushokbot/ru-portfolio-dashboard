@@ -102,7 +102,7 @@ else {
     L.log(`T-Bank: ${Object.keys(TB).length}/${universe.length} instruments`);
   } catch (e) {
     L.log(`T-Bank failed: ${e.message}`);
-    warnings.push(e.status === 401 ? "T-Bank token expired — renew it in .env" : "T-Bank API unavailable");
+    warnings.push(e.status === 401 ? "T-Bank token expired — renew it in ~/hub/secrets/.env" : "T-Bank API unavailable");
   }
 }
 function periodLabel(e) {
