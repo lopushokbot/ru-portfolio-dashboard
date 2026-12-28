@@ -1,8 +1,8 @@
 {
  "meta": {
-  "builtAt": "2026-12-27T04:02:52.816Z",
+  "builtAt": "2026-12-28T04:03:06.979Z",
   "pricesAsOf": "2026-12-25",
-  "earningsAsOf": "2026-12-27",
+  "earningsAsOf": "2026-12-28",
   "forwardSource": "dohod.ru next-12-months net income forecast (Dohod's own analysts — not a multi-broker consensus)",
   "sources": {
    "smartlab": 47,
@@ -1380,13 +1380,12 @@
     "source": "dohod.ru",
     "basis": "ntm"
    },
-   "divTtm": 0.11,
-   "nextDiv": {
-    "record": "2026-12-28",
-    "lastBuy": "2026-12-25",
-    "amt": 0.1
-   },
+   "divTtm": 0.21000000000000002,
    "divPast": [
+    {
+     "record": "2026-12-28",
+     "amt": 0.1
+    },
     {
      "record": "2026-05-19",
      "amt": 0.11
