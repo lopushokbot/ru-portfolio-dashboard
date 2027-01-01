@@ -1,8 +1,8 @@
 {
  "meta": {
-  "builtAt": "2026-12-31T04:02:47.439Z",
+  "builtAt": "2027-01-01T04:02:48.405Z",
   "pricesAsOf": "2026-12-30",
-  "earningsAsOf": "2026-12-31",
+  "earningsAsOf": "2027-01-01",
   "forwardSource": "dohod.ru next-12-months net income forecast (Dohod's own analysts — not a multi-broker consensus)",
   "sources": {
    "smartlab": 47,
@@ -171,11 +171,11 @@
    },
    "hist": {
     "min": 0.5485074733,
-    "max": 1.17141061514,
-    "median": 0.915395761027,
-    "quarters": 17,
+    "max": 1.14779651938,
+    "median": 0.897037103911,
+    "quarters": 16,
     "excluded": 0,
-    "from": "2021Q4",
+    "from": "2022Q4",
     "to": "2026Q3",
     "source": "smart-lab",
     "metric": "pb"
@@ -235,11 +235,11 @@
    },
    "hist": {
     "min": 0.840026691589,
-    "max": 6.86844971591,
-    "median": 1.801613865495,
-    "quarters": 18,
+    "max": 3.59401019022,
+    "median": 1.59750957221,
+    "quarters": 17,
     "excluded": 2,
-    "from": "2021Q4",
+    "from": "2022Q1",
     "to": "2026Q3",
     "source": "smart-lab",
     "metric": "pb"
@@ -295,10 +295,10 @@
    "hist": {
     "min": 4.055129452,
     "max": 44.0332704312,
-    "median": 6.2442104713,
-    "quarters": 17,
+    "median": 6.74339902895,
+    "quarters": 16,
     "excluded": 1,
-    "from": "2021Q4",
+    "from": "2022Q1",
     "to": "2026Q3",
     "source": "smart-lab",
     "metric": "pe"
@@ -350,10 +350,10 @@
    "hist": {
     "min": 5.03015161052,
     "max": 37.6188181485,
-    "median": 14.74046318005,
-    "quarters": 16,
+    "median": 16.7393619989,
+    "quarters": 15,
     "excluded": 1,
-    "from": "2021Q4",
+    "from": "2022Q1",
     "to": "2026Q3",
     "source": "smart-lab",
     "metric": "pe"
@@ -414,10 +414,10 @@
    "hist": {
     "min": 2.84069868585,
     "max": 8.48409039061,
-    "median": 5.23960945051,
-    "quarters": 15,
+    "median": 5.195982838555,
+    "quarters": 14,
     "excluded": 0,
-    "from": "2021Q4",
+    "from": "2022Q2",
     "to": "2026Q3",
     "source": "smart-lab",
     "metric": "pe"
@@ -465,10 +465,10 @@
    "hist": {
     "min": 3.36627615219,
     "max": 23.3153970522,
-    "median": 9.867999194035,
-    "quarters": 18,
+    "median": 10.4888255815,
+    "quarters": 17,
     "excluded": 0,
-    "from": "2021Q4",
+    "from": "2022Q1",
     "to": "2026Q3",
     "source": "smart-lab",
     "metric": "pe"
@@ -523,11 +523,11 @@
    },
    "hist": {
     "min": 5.24484953243,
-    "max": 12.0908523543,
-    "median": 7.652265856825,
-    "quarters": 18,
+    "max": 9.64004127876,
+    "median": 7.4929348171,
+    "quarters": 17,
     "excluded": 2,
-    "from": "2021Q4",
+    "from": "2022Q1",
     "to": "2026Q3",
     "source": "smart-lab",
     "metric": "pe"
@@ -581,7 +581,7 @@
     "max": 60.9129909893,
     "median": 18.962014142900003,
     "quarters": 18,
-    "excluded": 2,
+    "excluded": 1,
     "from": "2022Q2",
     "to": "2026Q3",
     "source": "smart-lab",
@@ -633,11 +633,11 @@
    },
    "hist": {
     "min": 6.01459870542,
-    "max": 31.7030695922,
-    "median": 9.35567448071,
-    "quarters": 20,
+    "max": 17.1239092257,
+    "median": 8.70539961422,
+    "quarters": 19,
     "excluded": 0,
-    "from": "2021Q4",
+    "from": "2022Q1",
     "to": "2026Q3",
     "source": "smart-lab",
     "metric": "pe"
@@ -691,7 +691,7 @@
     "max": 52.6449,
     "median": 23.0774046128,
     "quarters": 16,
-    "excluded": 4,
+    "excluded": 3,
     "from": "2022Q4",
     "to": "2026Q3",
     "source": "smart-lab",
